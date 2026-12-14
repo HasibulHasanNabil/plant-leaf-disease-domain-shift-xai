@@ -1,0 +1,4 @@
+Model,Test Acc,Macro Precision,Macro Recall,Macro F1,Params (M),Size (MB),Latency (ms/img)
+EfficientNet-B0 (Proposed Lightweight),0.9939,0.9921,0.9949,0.9934,4.03,15.65,12.08
+MobileNetV2 (Ultra-Lightweight Baseline),0.9935,0.992,0.9946,0.9933,2.24,8.79,6.17
+ResNet50 (Heavyweight Baseline),0.9964,0.9968,0.9962,0.9965,23.54,90.1,6.32

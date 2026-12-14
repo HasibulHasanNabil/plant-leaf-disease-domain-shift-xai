@@ -1,0 +1,4 @@
+Variant,Test Acc (%),Macro F1
+"A1: Single-Stage (No CW, LS=0.0)",99.29,0.9924
+A2: Two-Stage + Class Weights (LS=0.0),98.84,0.9892
+A3: Two-Stage + Class Weights + LS=0.05,99.39,0.9946
